@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memory Game</title>
+  <link rel="stylesheet" href="./assets/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
+</head>
+<body>
+
+  <!-- Container Principal -->
+  <div class="wrap">
+
+    <!-- Área onde o jogo será montado via JS -->
+    <div class="game"></div>
+
+    <!-- Modal exibido quando o jogador vence -->
+    <div class="modal-overlay">
+      <div class="modal">
+        <h2 class="winner">You Rock!</h2>
+        <button class="restart">Play Again?</button>
+
+        <!-- Créditos -->
+        <p class="message">
+          Developed on <a href="https://codepen.io">CodePen</a> by
+          <a href="https://codepen.io/natewiley">Nate Wiley</a>
+        </p>
+
+        <!-- Convite para seguir no TikTok -->
+        <p class="share-text">Me segue no TikTok?</p>
+        <div class="tiktok-link">
+          <a target="_blank" href="https://www.tiktok.com/@_oigabe">
+            <span class="fa fa-music"></span> @_oigabe
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer>
+      <p class="disclaimer">
+        All logos are property of their respective owners. No copyright
+        infringement intended.
+      </p>
+    </footer>
+  </div>
+
+  <!-- jQuery + JS do jogo -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
